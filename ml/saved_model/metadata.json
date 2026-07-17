@@ -1,0 +1,11 @@
+{
+    "model_type": "random_forest",
+    "trained_at": "2026-07-14 09:09:45",
+    "metrics": {
+        "mae": 91780.05831366137,
+        "rmse": 445174.4843077348,
+        "r2_score": 0.5438276143717474
+    },
+    "features_count": 24,
+    "dataset_samples": 61410
+}

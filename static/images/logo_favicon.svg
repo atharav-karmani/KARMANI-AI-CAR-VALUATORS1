@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+    <defs>
+        <linearGradient id="favGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#009DFF" />
+            <stop offset="100%" stop-color="#00E4A7" />
+        </linearGradient>
+    </defs>
+    <!-- Simplified high-visibility favicon shield -->
+    <path d="M50 10 C68 10 85 16 85 16 L85 55 C85 75 50 90 50 90 C50 90 15 75 15 55 L15 16 C15 16 32 10 50 10 Z" 
+          fill="url(#favGrad)" />
+    <!-- White Letter K inside Shield -->
+    <line x1="42" y1="35" x2="42" y2="65" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" />
+    <path d="M42 50 L58 35 M42 50 L58 65" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" />
+</svg>

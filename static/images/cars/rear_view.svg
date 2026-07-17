@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+    <rect width="100%" height="100%" fill="#0a0f1e" rx="12"/>
+    <path d="M0,50 L400,50 M0,100 L400,100 M0,150 L400,150 M0,200 L400,200 M50,0 L50,250 M100,0 L100,250 M150,0 L150,250 M200,0 L200,250 M250,0 L250,250 M300,0 L300,250 M350,0 L350,250" stroke="#ffffff" stroke-opacity="0.02" stroke-width="1"/>
+    
+    <!-- Car Rear Outline -->
+    <path d="M 120 75 C 150 72, 250 72, 280 75 C 310 78, 330 95, 335 125 L 340 165 C 340 172, 330 178, 315 178 C 300 178, 290 170, 290 160 L 290 152 L 110 152 L 110 160 C 110 170, 100 178, 85 178 C 70 178, 60 172, 60 165 L 65 125 C 70 95, 90 78, 120 75 Z" fill="none" stroke="#FF3366" stroke-width="2.5" stroke-linejoin="round"/>
+    
+    <!-- Windshield -->
+    <path d="M 140 85 L 260 85 L 278 112 L 122 112 Z" fill="rgba(255, 51, 102, 0.08)" stroke="#FF3366" stroke-width="1.5" stroke-opacity="0.6"/>
+    
+    <!-- Tailgate License Plate Panel -->
+    <rect x="150" y="130" width="100" height="20" rx="3" fill="none" stroke="#FF3366" stroke-width="1.5" stroke-opacity="0.8"/>
+    <text x="200" y="144" font-family="monospace" font-size="9" font-weight="700" fill="#FF3366" text-anchor="middle" letter-spacing="1">MH-12-KM-2026</text>
+    
+    <!-- Neon Red Taillights -->
+    <path d="M 75 120 L 115 120 L 110 126 L 80 126 Z" fill="#FF3366" filter="drop-shadow(0 0 5px #FF3366)"/>
+    <path d="M 325 120 L 285 120 L 290 126 L 320 126 Z" fill="#FF3366" filter="drop-shadow(0 0 5px #FF3366)"/>
+    
+    <!-- Quad Exhaust Pipes -->
+    <rect x="115" y="165" width="20" height="7" rx="1.5" fill="none" stroke="#FF3366" stroke-width="1.2"/>
+    <rect x="265" y="165" width="20" height="7" rx="1.5" fill="none" stroke="#FF3366" stroke-width="1.2"/>
+    
+    <text x="200" y="215" font-family="Outfit,sans-serif" font-size="12" font-weight="700" fill="#FF3366" text-anchor="middle" letter-spacing="0.05em">REAR ELEVATION VIEW</text>
+    <text x="200" y="230" font-family="Outfit,sans-serif" font-size="9" fill="rgba(255,255,255,0.3)" text-anchor="middle">KARMANI COMPUTER-AIDED SCHEMATIC</text>
+</svg>

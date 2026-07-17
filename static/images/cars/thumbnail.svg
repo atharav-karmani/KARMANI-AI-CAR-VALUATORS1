@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+    <rect width="100%" height="100%" fill="#0a0f1e" rx="12"/>
+    <path d="M0,50 L400,50 M0,100 L400,100 M0,150 L400,150 M0,200 L400,200 M50,0 L50,250 M100,0 L100,250 M150,0 L150,250 M200,0 L200,250 M250,0 L250,250 M300,0 L300,250 M350,0 L350,250" stroke="#ffffff" stroke-opacity="0.02" stroke-width="1"/>
+    
+    <!-- Neon Vehicle Wireframe Model Isometric Three-quarter view -->
+    <path d="M 90 140 L 150 115 L 290 115 L 340 140 C 350 148, 340 162, 310 162 L 130 162 C 100 162, 85 148, 90 140 Z" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linejoin="round"/>
+    
+    <path d="M 160 115 L 200 90 L 260 90 L 290 115 M 200 90 L 225 115 M 260 90 L 275 115" stroke="#009DFF" stroke-width="1.5" stroke-opacity="0.8"/>
+    
+    <circle cx="140" cy="162" r="18" fill="#060913" stroke="#00F0FF" stroke-width="2"/>
+    <circle cx="140" cy="162" r="8" fill="none" stroke="#009DFF" stroke-width="1.5"/>
+    
+    <circle cx="280" cy="162" r="18" fill="#060913" stroke="#00F0FF" stroke-width="2"/>
+    <circle cx="280" cy="162" r="8" fill="none" stroke="#009DFF" stroke-width="1.5"/>
+    
+    <text x="200" y="215" font-family="Outfit,sans-serif" font-size="12" font-weight="700" fill="#00F0FF" text-anchor="middle" letter-spacing="0.05em">AUTONOMOUS 3D WIREFRAME</text>
+    <text x="200" y="230" font-family="Outfit,sans-serif" font-size="9" fill="rgba(255,255,255,0.3)" text-anchor="middle">KARMANI AI CAR VALUATORS PLATFORM</text>
+</svg>
